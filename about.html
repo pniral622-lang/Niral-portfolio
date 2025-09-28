@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>About Me - Niral Bhanotar</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { 
+      font-family: 'Poppins', sans-serif; 
+      background: linear-gradient(135deg,#f8f9fa,#e9ecef); 
+      scroll-behavior: smooth; 
+    }
+    .navbar { background:#0d1b2a !important; }
+    .section-title { text-align:center; margin:60px 0 40px; }
+    .about-card { 
+      background:white; 
+      border-radius:12px; 
+      padding:40px; 
+      box-shadow:0 8px 20px rgba(0,0,0,0.1); 
+    }
+    .about-img { 
+      border-radius:12px; 
+      max-width:320px; 
+      height:auto; 
+      box-shadow:0 6px 15px rgba(0,0,0,0.2); 
+    }
+    .highlight { color:#0d1b2a; font-weight:600; }
+    .footer { background:#0d1b2a; color:white; text-align:center; padding:20px; margin-top:40px; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Niral Bhanotar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About Section -->
+  <section class="container py-5" style="margin-top:80px;">
+    <h2 class="section-title" data-aos="fade-up"><i class="bi bi-person-fill"></i> About Me</h2>
+    <div class="row align-items-center justify-content-center">
+      <div class="col-lg-5 mb-4 text-center" data-aos="fade-right">
+        <img src="https://i.postimg.cc/vTsTxJJk/image.png" alt="Niral Bhanotar" class="about-img">
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="about-card">
+          <h3>Hello, I'm <span class="highlight">Niral Bhanotar</span></h3>
+          <p class="mt-3">
+            A focused and skilled <strong>SOC Analyst</strong> with over 2 years of hands-on experience in the cybersecurity field. 
+            I specialize in detecting, analyzing, and responding to cyber threats while continuously enhancing security frameworks.
+          </p>
+          <p>
+            My expertise includes working with <span class="highlight">SIEM</span>, <span class="highlight">EDR</span>, and 
+            <span class="highlight">firewalls</span>. I have applied proactive threat-hunting methodologies aligned with the 
+            <span class="highlight">MITRE ATT&CK framework</span> to reduce risks and improve detection.
+          </p>
+          <p>
+            Beyond technical work, I value collaboration and have successfully worked with cross-functional teams 
+            to strengthen detection capabilities and incident response workflows. I’m passionate about 
+            staying ahead of evolving cyber threats and bringing actionable insights to safeguard systems.
+          </p>
+          <a href="projects.html" class="btn btn-dark mt-3"><i class="bi bi-rocket-takeoff-fill"></i> View My Work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Niral Bhanotar | All Rights Reserved</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
